@@ -32,6 +32,7 @@
 | [19_design_drivers.md](19_design_drivers.md) | 設計上の要点 |
 | [20_engineering_needs.md](20_engineering_needs.md) | 実装相談の入口 |
 | [21_gameplay_gaps_and_proposals.md](21_gameplay_gaps_and_proposals.md) | 現行コードと企画を照らした遊びの不足・追加提案 |
+| [25_waza_and_magic_research.md](25_waza_and_magic_research.md) | 技（スキルと魔法）の他作品調査と検討中の案 |
 
 ## 今回確認した企画の核
 
