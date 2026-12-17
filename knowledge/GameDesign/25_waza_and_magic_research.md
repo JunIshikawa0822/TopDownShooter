@@ -166,3 +166,16 @@
 - **③役割**：魔法の得意は「射線が通らない・範囲・状態を作る・制御・補助」、銃の得意は「射線が通る相手を継続して削る」。魔法でも倒しきれるが、単体を確実に削るのは銃、という差にする案。
 - **④往復**：ルーン文字 や杖の効果として「銃で当てると MP が少し戻る」のような橋渡しを作れる（基本の仕組みにはしない）。
 - **⑥一体化**：本作の弾の種類（属性弾）は、すでに少しこの型に寄っている。属性弾と属性魔法の役割を分ける必要がある（例：属性弾は単体に状態を付ける、魔法は範囲・地形に状態を作る）。
+
+## 6. 脱出シューターの守り（ガード・回避・盾）の調査（2026-12-17）
+
+| ゲーム | 回避 | ガード・盾 | 要点 |
+|---|---|---|---|
+| ARC Raiders | 回避ロールあり。スタミナを使い、無敵は一瞬だけ。ダッシュ中のロールは速く遠いが、スタミナを多く使う | 一般的なガードはない。「シールド」は手に持つ盾ではなく、体力の手前でダメージを減らす防御の層（回復はバッテリー） | 守りは回避・遮蔽・防御の層。近接は弱めで、弱った敵へのとどめ向き |
+| Dark and Darker | — | **盾を持てる職だけ**がガードできる。押している間構え、向きを自分で合わせる。正面でも完全には防げない。パリィは一部の武器だけ | ガードは「盾という装備」の機能 |
+| Marathon | — | 職（Destroyer）の能力で前方にバリケードを張る。張っている間と、攻撃を受けるたびにエネルギーが減る | ガードは「能力」で、資源を消費する |
+| Escape from Tarkov | — | 一般的なガードはない。守りは防具（部位ごとの防護） | 守りは装備の層 |
+
+出典：[ARC Raiders Wiki：Dodge Roll](https://arcraiders.wiki/wiki/Dodge_Roll)、[All Things How：ARC Raiders の回避](https://allthings.how/arc-raiders-pc-dodge-roll-controls-keybinds-and-timing-tips)、[Pro Game Guides：Dark and Darker の防御](https://progameguides.com/dark-and-darker/how-to-block-in-dark-and-darker/)、[Insider Gaming：Marathon の全シェル](https://insider-gaming.com/every-runner-shell-in-marathon-all-abilities-explained/)、[Mobalytics：Destroyer](https://mobalytics.gg/marathon/runners/destroyer)。Hunt: Showdown 1896 と Zero Sievert は今回の検索では確認できなかった。
+
+**傾向**：脱出シューターでは、**誰でも使える一般的なガードはほぼない**。守りは「回避（スタミナを使い、無敵は一瞬）」「遮蔽」「防具やシールドのような防御の層」が基本。ガードがある場合は、**盾という装備**か、**資源を使う能力**に限られる。
