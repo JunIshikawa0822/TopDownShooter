@@ -179,3 +179,42 @@
 出典：[ARC Raiders Wiki：Dodge Roll](https://arcraiders.wiki/wiki/Dodge_Roll)、[All Things How：ARC Raiders の回避](https://allthings.how/arc-raiders-pc-dodge-roll-controls-keybinds-and-timing-tips)、[Pro Game Guides：Dark and Darker の防御](https://progameguides.com/dark-and-darker/how-to-block-in-dark-and-darker/)、[Insider Gaming：Marathon の全シェル](https://insider-gaming.com/every-runner-shell-in-marathon-all-abilities-explained/)、[Mobalytics：Destroyer](https://mobalytics.gg/marathon/runners/destroyer)。Hunt: Showdown 1896 と Zero Sievert は今回の検索では確認できなかった。
 
 **傾向**：脱出シューターでは、**誰でも使える一般的なガードはほぼない**。守りは「回避（スタミナを使い、無敵は一瞬）」「遮蔽」「防具やシールドのような防御の層」が基本。ガードがある場合は、**盾という装備**か、**資源を使う能力**に限られる。
+
+## 7. ウィッチャー3のルーン文字の調査（2026-12-19）
+
+本作のルーン文字のモデル。
+
+### 7-1. 仕組み
+
+| 項目 | 内容 |
+|---|---|
+| 付ける場所 | 武器には**ルーンストーン**、防具には**グリフ**を、装備のソケットに付ける |
+| ソケットの数 | 装備ごとに0〜3つ（装備によって決まっている） |
+| 入手 | 怪物の巣などで拾う、商人から買う、鍛冶屋で作る（設計図と素材） |
+| 外す・戻す | 古い装備を売らずに**解体すると取り戻せる** |
+| 段階 | 各ルーンストーンに弱・中・強の3段階（効果は 2%・3%・5% のように伸びる） |
+| ルーンワード（拡張 Hearts of Stone） | ルーン職人に**決まった組み合わせのルーンとお金**を払って武器に付与する、より強い特別な効果。**ソケットをすべて埋め**、すでに付いていたルーンは消える。ソケットの数で付けられるルーンワードの段階が決まる |
+
+### 7-2. 武器のルーンストーンの効果
+
+| 名前 | 効果 |
+|---|---|
+| Dazhbog | 当てると燃やす確率 |
+| Devana | 出血させる確率 |
+| Morana | 毒にする確率 |
+| Zoria | 凍らせる確率 |
+| Triglav | 気絶させる確率 |
+| Stribog | よろめかせる確率 |
+| Svarog | 鎧貫通（固定値 +10・+20・+30） |
+| Chernobog | 攻撃力（資料によってはダメージ反射） |
+| Perun | アドレナリンの溜まり方 |
+| Veles | 印（魔法）の強さ |
+
+### 7-3. 傾向
+
+- 効果は**ほとんどが小さな数値の上乗せ**（状態異常の確率、攻撃力、貫通）。武器の動きは変えない。
+- 種類は少なく（武器用10種）、**同じ種類を重ねて強める**のが基本の遊び方。
+- 「**魔法の強さ**」「**資源の溜まり方**」のように、武器の外の仕組みを伸ばすルーンもある。武器と魔法をつなぐ役。
+- 変わった効果は**ルーンワード**（組み合わせ・高コスト・ソケット全部）に寄せている。
+
+出典：[Fextralife：Runestones](https://thewitcher3.wiki.fextralife.com/Runestones)、[Fextralife：Upgrades](https://thewitcher3.wiki.fextralife.com/Upgrades)、[Gamestegy：Runes & Glyphs](https://gamestegy.com/witcher-3/wiki/runes-and-glyphs)、[GameSkinny：ルーンストーンの手引き](https://www.gameskinny.com/sj16v/the-witcher-3-wild-hunt-guide-to-runestones-runestone-diagrams-and-crafting)、[Gosunoob：ルーンワードとグリフワード](https://www.gosunoob.com/witcher-3/runeword-glyphword-enchantments-guide/)、[Gamepressure：ルーン職人](https://www.gamepressure.com/thewitcher3/runewright/z17d2d)。Chernobog の効果は資料によって食い違う。
