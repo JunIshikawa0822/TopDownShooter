@@ -218,3 +218,13 @@
 - 変わった効果は**ルーンワード**（組み合わせ・高コスト・ソケット全部）に寄せている。
 
 出典：[Fextralife：Runestones](https://thewitcher3.wiki.fextralife.com/Runestones)、[Fextralife：Upgrades](https://thewitcher3.wiki.fextralife.com/Upgrades)、[Gamestegy：Runes & Glyphs](https://gamestegy.com/witcher-3/wiki/runes-and-glyphs)、[GameSkinny：ルーンストーンの手引き](https://www.gameskinny.com/sj16v/the-witcher-3-wild-hunt-guide-to-runestones-runestone-diagrams-and-crafting)、[Gosunoob：ルーンワードとグリフワード](https://www.gosunoob.com/witcher-3/runeword-glyphword-enchantments-guide/)、[Gamepressure：ルーン職人](https://www.gamepressure.com/thewitcher3/runewright/z17d2d)。Chernobog の効果は資料によって食い違う。
+
+## 8. ELDEN RING NIGHTREIGN の遺物の色（2026-12-19）
+
+- 遺物は赤・青・黄・緑の4色。効果は拾ったときにランダムで決まる。
+- 遺物を付ける「器」は、色付きの枠を3つ持ち、同じ色の遺物だけが付く。
+- **器はキャラクター（クラス）ごとに違う**。最初の器はクラスごとに色の並びが決まっていて（例：ワイルダーは赤・赤・青）、ほかの器は買って入れ替えられる。
+- 色の仕組みの狙いについて、開発者の公式な説明は見つからなかった。攻略サイトでは「ビルドを組むときに戦略の要素を足すための制限」「器の枠の並びが、すべての遺物選びを形作る」と説明されている。
+- 見えること：色は効果の分類とは対応していない。**クラスごとの器の違い**と、**ランダムな遺物を何度も周回して集める**ことを前提にした制限になっている。
+
+出典：[Maxroll：Relics & Vessels](https://maxroll.gg/elden-ring-nightreign/guides/relics-vessels-guide)、[ELDEN RING Wiki（wiki.gg）：Relics](https://eldenring.wiki.gg/wiki/Nightreign:Relics)、[ItemLevel：What are relics](https://itemlevel.net/what-are-relics-in-elden-ring-nightreign/)、[The Escapist：Relics explained](https://www.escapistmagazine.com/elden-ring-nightreign-relics-explained/)
